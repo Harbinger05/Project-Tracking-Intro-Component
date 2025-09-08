@@ -216,6 +216,10 @@ main {
         padding-top: 3rem;
     }
 
+    .main-flex{
+        padding-bottom: 3rem;
+    }
+
     .txt {
         padding-inline: 1rem;
         margin-top: 7rem;
